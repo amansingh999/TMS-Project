@@ -1,0 +1,19 @@
+import express from 'express';
+import cors from 'cors';
+import { env } from './config/env';
+import apiRoutes from './routes';
+import { errorHandler, notFoundHandler } from './middleware/error-handler';
+
+export function createApp() {
+  const app = express();
+
+  app.use(cors({ origin: env.corsOrigin }));
+  app.use(express.json());
+
+  app.use('/api', apiRoutes);
+
+  app.use(notFoundHandler);
+  app.use(errorHandler);
+
+  return app;
+}

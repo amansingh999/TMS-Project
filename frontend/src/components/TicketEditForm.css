@@ -1,0 +1,28 @@
+.status-selector__form,
+.ticket-edit-form__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.status-selector__hint {
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.ticket-edit-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.ticket-edit-form__actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 640px) {
+  .ticket-edit-form__row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,10 @@
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.comment-form__actions {
+  display: flex;
+  justify-content: flex-end;
+}

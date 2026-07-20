@@ -1,0 +1,12 @@
+.ticket-list-page__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.ticket-list-page__subtitle {
+  margin-top: 0.35rem;
+  color: var(--text-muted);
+}
